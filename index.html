@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Don</title>
+  <meta name="description" content="conta gives people control of their own money.">
+  <meta name="author" content="Don">
+  <link rel="canonical" href="https://don.ooo/">
+  <meta property="og:title" content="Don">
+  <meta property="og:description" content="conta gives people control of their own money.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://don.ooo/">
+  <meta property="og:image" content="https://don.ooo/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Don">
+  <meta name="twitter:description" content="conta gives people control of their own money.">
+  <meta name="twitter:image" content="https://don.ooo/og.png">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="home">
+  <a class="skip" href="#content">skip</a>
+  <button class="menu-toggle" type="button" id="menu-open" aria-expanded="false" aria-controls="drawer" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+  <a class="corner-link" href="/photos/"><span class="full">ACCESS THE PHOTOS ↗</span><span class="short">PHOTOS ↗</span></a>
+  <main class="hero" id="content">
+    <picture class="hero-photo">
+      <source type="image/avif" srcset="/photos/18-large.avif">
+      <img src="/photos/18-large.webp" alt="" width="1440" height="1920">
+    </picture>
+    <div class="scrim" aria-hidden="true"></div>
+    <canvas id="grain" aria-hidden="true"></canvas>
+    <div class="hero-center">
+      <h1>DON</h1>
+      <nav class="hero-sub" aria-label="Primary">
+        <a href="/about/">ABOUT</a>
+        <a href="https://conta.vc" rel="noopener noreferrer">CONTA ↗</a>
+        <a href="https://x.com/thedonkey" rel="noopener noreferrer">X ↗</a>
+      </nav>
+    </div>
+  </main>
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="drawer" id="drawer" hidden aria-hidden="true" aria-label="Menu">
+    <div class="drawer-head">
+      <a class="drawer-mark" href="/">DON.</a>
+      <button class="drawer-close" type="button" id="menu-close" aria-label="Close menu">×</button>
+    </div>
+    <nav class="drawer-nav">
+      <a href="/" aria-current="page">HOME</a>
+      <a href="/about/">ABOUT</a>
+      <a href="/photos/">PHOTOS</a>
+    </nav>
+    <div class="drawer-foot">
+      <p>LINKS</p>
+      <a href="https://conta.vc" rel="noopener noreferrer">CONTA ↗</a>
+      <a href="https://x.com/thedonkey" rel="noopener noreferrer">X ↗</a>
+    </div>
+  </aside>
+  <script src="/menu.js"></script>
+  <script src="/grain.js"></script>
+</body>
+</html>
